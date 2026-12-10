@@ -60,6 +60,8 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 
 ## Image Upscaling & Enhancement
 
+- [Tatany](https://tatany.app/ai-tattoo-generator) - Browser-based AI tattoo design studio with 12+ styles, printable stencil export, and virtual placement try-on.
+
 | | Tool | Free Tier | API | Description |
 |:---:|------|-----------|-----|-------------|
 | <img src="https://www.google.com/s2/favicons?domain=topazlabs.com&sz=32" width="16"> | [Topaz Photo AI](https://topazlabs.com/photo-ai) | ❌ Trial | ❌ | Industry-leading desktop app with AI denoising, sharpening, and upscaling. |
